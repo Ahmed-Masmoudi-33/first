@@ -13,12 +13,29 @@ import { MemberFormComponent } from './member-form/member-form.component';
 import {MatInputModule} from "@angular/material/input";
 import {ReactiveFormsModule} from "@angular/forms";
 import {FormsModule} from "@angular/forms";
+import { ConfirmComponent } from './confirm/confirm.component';
+import {MatDialogModule} from "@angular/material/dialog";
+import { TemplateComponent } from './template/template.component';
+import {MatSidenavModule} from "@angular/material/sidenav";
+import {MatToolbarModule} from "@angular/material/toolbar";
+import {MatListModule} from "@angular/material/list";
+import {MatMenuModule} from "@angular/material/menu";
+import { DashboardComponent } from './dashboard/dashboard.component';
+import { ToolsComponent } from './tools/tools.component';
+import { ArticlesComponent } from './articles/articles.component';
+import { EventsComponent } from './events/events.component';
 
 @NgModule({
   declarations: [
     AppComponent,
     MemberComponent,
-    MemberFormComponent
+    MemberFormComponent,
+    ConfirmComponent,
+    TemplateComponent,
+    DashboardComponent,
+    ToolsComponent,
+    ArticlesComponent,
+    EventsComponent
   ],
   imports: [
     HttpClientModule,
@@ -29,7 +46,12 @@ import {FormsModule} from "@angular/forms";
     MatIconModule,
     MatInputModule,
     ReactiveFormsModule,
-    FormsModule
+    FormsModule,
+    MatDialogModule,
+    MatSidenavModule,
+    MatToolbarModule,
+    MatListModule,
+    MatMenuModule
   ],
   providers: [],
   bootstrap: [AppComponent]
