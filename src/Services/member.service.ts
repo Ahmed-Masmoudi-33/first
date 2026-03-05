@@ -14,10 +14,13 @@ export class MemberService {
     return this.httpClient.get<Member[]>('http://localhost:3000/Members');
 
   }
-  AddMember(member: Member):void {
-    this.httpClient.post<Member[]>('http://localhost:3000/Members', member);
+  AddMember(member: Member):Observable <void> {
+    return this.httpClient.post<void>('http://localhost:3000/Members', member);
   }
   updateMember(member: Member):void {
     this.httpClient.put<Member[]>('http://localhost:3000/Members', member);
+  }
+  deleteMember(id: String):Observable<void> {
+    return this.httpClient.delete<void>(`http://localhost:3000/Members/${id}`);
   }
 }

@@ -20,5 +20,11 @@ export class MemberComponent implements OnInit {
     this.MS.GetAllMembers().subscribe((data) => {this.dataSource = data})
 
   }
+  delete(id: String) {
+    this.MS.deleteMember(id).subscribe((res) => {
+      //recuperer le contenu actualise de la base
+      this.MS.GetAllMembers().subscribe((data) => {this.dataSource = data})
+    })
+  }
 
 }
