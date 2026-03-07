@@ -1,0 +1,32 @@
+<mat-dialog-content [formGroup]="form">
+
+  <mat-form-field appearance="fill">
+
+    <input matInput
+           placeholder="titre"
+           formControlName="titre">
+  </mat-form-field>
+
+  <mat-form-field appearance="fill">
+
+    <input matInput placeholder="dateDebut" formControlName="dateDebut">
+  </mat-form-field>
+
+  <mat-form-field appearance="fill">
+
+    <input matInput placeholder="dateFin" formControlName="dateFin">
+  </mat-form-field>
+
+
+  <mat-form-field appearance="fill">
+
+    <input matInput placeholder="Lieu" formControlName="Lieu">
+  </mat-form-field>
+
+
+</mat-dialog-content>
+
+<mat-dialog-actions>
+  <button class="mat-raised-button"(click)="close()">Close</button>
+  <button class="mat-raised-button mat-primary"(click)="save()">Save</button>
+</mat-dialog-actions>

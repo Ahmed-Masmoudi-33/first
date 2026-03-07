@@ -5,6 +5,7 @@ import {MemberComponent} from "./member/member.component";
 import {DashboardComponent} from "./dashboard/dashboard.component";
 import {ToolsComponent} from "./tools/tools.component";
 import {ArticlesComponent} from "./articles/articles.component";
+import {EventsComponent} from "./events/events.component";
 //correspendanece entre le path et le composant
 const routes: Routes = [
   {
@@ -20,24 +21,24 @@ const routes: Routes = [
     component: MemberFormComponent,
   },
   {
-    path:'/dashboard',
+    path:'dashboard',
     component : DashboardComponent,
   },
   {
-    path:'/member',
+    path:'member',
     component : MemberComponent,
   },
   {
-    path:'/tools',
+    path:'tools',
     component : ToolsComponent,
   },
   {
-    path:'/articles',
+    path:'articles',
     component : ArticlesComponent,
   },
   {
-    path:'/events',
-    component : ArticlesComponent,
+    path:'events',
+    component : EventsComponent,
   },
   {
     path: '**',
