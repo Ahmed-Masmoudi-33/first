@@ -6,7 +6,7 @@ import { AppComponent } from './app.component';
 import { MemberComponent } from './member/member.component';
 import {MatTableModule} from '@angular/material/table';
 import {MatIconModule} from '@angular/material/icon';
-
+import {MatDatepickerModule} from '@angular/material/datepicker';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import {HttpClientModule} from "@angular/common/http";
 import { MemberFormComponent } from './member-form/member-form.component';
@@ -27,6 +27,9 @@ import { EventsComponent } from './events/events.component';
 import {MatSortModule} from "@angular/material/sort";
 import {MatPaginator, MatPaginatorModule} from '@angular/material/paginator';
 import { EvtCreateComponent } from './evt-create/evt-create.component';
+import {MatNativeDateModule} from '@angular/material/core';
+import { EvtDetailsComponent } from './evt-details/evt-details.component';
+
 
 @NgModule({
   declarations: [
@@ -39,7 +42,9 @@ import { EvtCreateComponent } from './evt-create/evt-create.component';
     ToolsComponent,
     ArticlesComponent,
     EventsComponent,
-    EvtCreateComponent
+    EvtCreateComponent,
+    EvtDetailsComponent
+    
   ],
   imports: [
     HttpClientModule,
@@ -57,7 +62,10 @@ import { EvtCreateComponent } from './evt-create/evt-create.component';
     MatListModule,
     MatMenuModule,
     MatSortModule,
-    MatPaginatorModule
+    MatPaginatorModule,
+    MatDatepickerModule,
+    MatNativeDateModule
+    
   ],
   providers: [],
   bootstrap: [AppComponent]

@@ -40,9 +40,9 @@
     <ng-container matColumnDef="actions">
       <th mat-header-cell *matHeaderCellDef mat-sort-header> actions </th>
       <td mat-cell *matCellDef="let row">
-        <mat-icon>edit</mat-icon>
+        <button (click)="openEdit(row.id)"><mat-icon>edit</mat-icon></button>
         <mat-icon>delete</mat-icon>
-        <mat-icon>visibility</mat-icon>
+        <button (click)="openDetails(row.id)"><mat-icon>visibility</mat-icon></button>
         <mat-icon>assignment-ind</mat-icon>
 
 
