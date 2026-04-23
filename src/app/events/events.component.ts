@@ -46,12 +46,12 @@ open() {
     MatDialog.data=id;
     let dialogRef= this.dialog.open(EvtCreateComponent,MatDialog);
     //envoyer id a la boite de dialogue
-    dialogRef.afterClosed().subscribe((res)=>{
+    dialogRef.afterClosed().subscribe((res)=>{if(res){
       //appel de service pour ajouter un evt  
       this.ES.UpdateEvt(res,id).subscribe(()=>{
         this.fetch();
       })
-    })
+    }})
 
   }
   openDetails(id:string) {

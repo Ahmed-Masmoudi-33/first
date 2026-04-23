@@ -29,6 +29,12 @@ import {MatPaginator, MatPaginatorModule} from '@angular/material/paginator';
 import { EvtCreateComponent } from './evt-create/evt-create.component';
 import {MatNativeDateModule} from '@angular/material/core';
 import { EvtDetailsComponent } from './evt-details/evt-details.component';
+import { firebaseConfig } from './environment';
+import { AngularFireModule } from '@angular/fire/compat';
+import { AngularFireAuthModule } from '@angular/fire/compat/auth';
+import { LoginComponent } from './login/login.component';
+import {MatCardModule} from '@angular/material/card';
+
 
 
 @NgModule({
@@ -43,7 +49,8 @@ import { EvtDetailsComponent } from './evt-details/evt-details.component';
     ArticlesComponent,
     EventsComponent,
     EvtCreateComponent,
-    EvtDetailsComponent
+    EvtDetailsComponent,
+    LoginComponent
     
   ],
   imports: [
@@ -64,7 +71,11 @@ import { EvtDetailsComponent } from './evt-details/evt-details.component';
     MatSortModule,
     MatPaginatorModule,
     MatDatepickerModule,
-    MatNativeDateModule
+    MatNativeDateModule,
+    //pour connecter l'application a firebase
+    AngularFireModule.initializeApp(firebaseConfig),
+    AngularFireAuthModule,
+    MatCardModule
     
   ],
   providers: [],

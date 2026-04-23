@@ -1,6 +1,12 @@
 <!--string interpolation-->
-{{title}}
 <!--appel selector-->
 <!--<app-member></app-member>-->
 <router-outlet></router-outlet>
-<app-template></app-template>
+<div *ngIf ="!isLoggedIn">
+  <app-template></app-template>
+</div>
+
+<div *ngIf ="isLoggedIn">
+  <app-login></app-login>
+</div>
+

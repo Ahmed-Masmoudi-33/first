@@ -17,28 +17,32 @@
   ],
   "Evt": [
     {
-      "id": "1"
+      "id": "1",
+      "titre": "code",
+      "dateDebut": "2026-04-15T23:00:00.000Z",
+      "dateFin": "2026-04-16T23:00:00.000Z",
+      "Lieu": "darna"
     },
     {
       "id": "2",
-      "titre": "Iftar",
-      "dateDebut": "14/3/2026",
-      "dateFin": "14/3/2026",
-      "Lieu": "IIT"
+      "titre": "zedf",
+      "dateDebut": "2026-04-15T23:00:00.000Z",
+      "dateFin": "2026-04-22T23:00:00.000Z",
+      "Lieu": "kj"
     },
     {
       "id": "3",
-      "titre": "Iftar",
-      "dateDebut": "14/3/2026",
-      "dateFin": "14/3/2026",
-      "Lieu": "IIT Ons"
+      "titre": "workshop",
+      "dateDebut": "2026-03-15T23:00:00.000Z",
+      "dateFin": "2026-03-16T23:00:00.000Z",
+      "Lieu": "online"
     },
     {
       "id": "4",
-      "titre": "Iftar",
-      "dateDebut": "14/3/2026",
-      "dateFin": "14/3/2026",
-      "Lieu": "IIT Mharza"
+      "titre": "codecore",
+      "dateDebut": "2026-04-17T23:00:00.000Z",
+      "dateFin": "2026-04-18T23:00:00.000Z",
+      "Lieu": "iit"
     },
     {
       "id": "5",
@@ -81,6 +85,9 @@
       "dateDebut": "2026-04-14T23:00:00.000Z",
       "dateFin": "2026-04-17T23:00:00.000Z",
       "Lieu": "reb3i"
+    },
+    {
+      "id": "IBU3XOo"
     }
   ]
 }
