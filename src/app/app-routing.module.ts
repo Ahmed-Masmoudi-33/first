@@ -15,8 +15,7 @@ const routes: Routes = [
     component:MemberFormComponent
   },
   {
-    path: '',
-    component: LoginComponent,
+    path: '',redirectTo: '/login', pathMatch: 'full'
   },
 
   {
@@ -57,11 +56,6 @@ const routes: Routes = [
     path:'events',
     component : EventsComponent,
     canActivate: [AuthGuard]
-
-  },
-  {
-    path: '**',
-    component: MemberComponent,
 
   }
 ];

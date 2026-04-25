@@ -1,1 +1,54 @@
-<p>dashboard works!</p>
+<div class="cards-container">
+  <mat-card class="card">
+    <mat-card-header>
+      <mat-card-title>NB Members</mat-card-title>
+      <mat-card-subtitle>{{ NBmembers }}</mat-card-subtitle>
+    </mat-card-header>
+  </mat-card>
+
+  <mat-card class="card">
+    <mat-card-header>
+      <mat-card-title>NB Events</mat-card-title>
+      <mat-card-subtitle>{{ NBevents }}</mat-card-subtitle>
+    </mat-card-header>
+  </mat-card>
+</div>
+
+<div class="charts-container">
+  <div class="chart-wrapper">
+    <canvas baseChart
+      [type]="'line'"
+      [datasets]="chartData"
+      [labels]="chartLabels"
+      [options]="chartOptions">
+    </canvas>
+  </div>
+
+  <div class="chart-wrapper">
+    <canvas baseChart
+      [type]="'pie'"
+      [datasets]="chartDataPie"
+      [labels]="chartLabelsPie"
+      [options]="chartOptions">
+    </canvas>
+  </div>
+
+  <div class="chart-wrapper">
+  <canvas baseChart
+      [type]="'doughnut'"
+      [datasets]="chartDataDoughnut"
+      [labels]="chartLabelsdoughnut"
+      [options]="chartOptions">
+    </canvas>
+  </div>
+  <div class="charts-container">
+  <div class="chart-wrapper">
+    <canvas baseChart
+      [type]="'line'"
+      [datasets]="chartDataMembers"
+      [labels]="chartLabelsMembers"
+      [options]="chartOptions">
+    </canvas>
+  </div>
+</div>
+

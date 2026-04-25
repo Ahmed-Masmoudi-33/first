@@ -34,6 +34,7 @@ import { AngularFireModule } from '@angular/fire/compat';
 import { AngularFireAuthModule } from '@angular/fire/compat/auth';
 import { LoginComponent } from './login/login.component';
 import {MatCardModule} from '@angular/material/card';
+import { NgChartsModule } from 'ng2-charts';
 
 
 
@@ -75,7 +76,8 @@ import {MatCardModule} from '@angular/material/card';
     //pour connecter l'application a firebase
     AngularFireModule.initializeApp(firebaseConfig),
     AngularFireAuthModule,
-    MatCardModule
+    MatCardModule,
+    NgChartsModule
     
   ],
   providers: [],

@@ -2,17 +2,21 @@
   "members": [
     {
       "cin": "798456231",
-      "name": "hmed",
-      "type": "etudiant",
+      "name": "hmed1",
+      "type": "student",
       "createDate": "04/02/2026",
-      "id": "NvONjhL"
+      "id": "NvONjhL",
+      "tab_event": [{"id":"1"},{"id":"3"},{"id":"2"}]
     },
+
     {
       "cin": "798456231",
       "name": "hmed",
-      "type": "etudiant",
+      "type": "teacher",
       "createDate": "04/02/2029",
-      "id": "o-n8fHo"
+      "id": "o-n8fHo",
+      "tab_event": [{"id":"1"},{"id":"3"},{"id":"2"}]
+
     }
   ],
   "Evt": [
@@ -88,6 +92,13 @@
     },
     {
       "id": "IBU3XOo"
+    },
+    {
+      "titre": "codeVS",
+      "dateDebut": "2026-04-22T23:00:00.000Z",
+      "dateFin": "2026-04-23T23:00:00.000Z",
+      "Lieu": "IIT",
+      "id": "3LdV3ql"
     }
   ]
 }

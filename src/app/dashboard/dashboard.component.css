@@ -1,0 +1,75 @@
+/* Global spacing */
+body {
+  background: #f5f7fb;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Cards container */
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 30px 0;
+  flex-wrap: wrap;
+}
+
+/* Card style */
+.card {
+  width: 260px;
+  border-radius: 20px;
+  padding: 10px;
+  text-align: center;
+  transition: 0.3s ease;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* Hover effect */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Title */
+mat-card-title {
+  font-size: 16px;
+  color: #777;
+}
+
+/* Big number */
+mat-card-subtitle {
+  font-size: 32px;
+  color: #3f51b5;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Charts container */
+.charts-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+/* Chart box */
+.chart-wrapper {
+  width: 400px;
+  max-width: 90%;
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+/* Hover animation */
+.chart-wrapper:hover {
+  transform: scale(1.02);
+}
+
+/* Canvas fix */
+canvas {
+  width: 100% !important;
+  height: auto !important;
+}
