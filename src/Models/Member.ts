@@ -6,6 +6,6 @@ export interface Member {
   name: string;
   type: string;
   createDate: string;
-  tab_event:string[];
+  tab_event:Evt[];
 
 }

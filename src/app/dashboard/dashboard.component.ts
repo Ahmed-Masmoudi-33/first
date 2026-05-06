@@ -67,10 +67,12 @@ export class DashboardComponent {
       }];
       const names = [...new Set(response.map(m => m.name))];  //[... new Set()] pour extraire les noms uniques
       this.chartLabelsMembers = names;
-      const count = response.map(e => e.tab_event ? e.tab_event.length : 0); // compter le nombre d'événements par membre
-      console.log(count);
+      
+      // Count events per member by getting the length of each member's tab_event array
+      const eventCounts = response.map(m => m.tab_event ? m.tab_event.length : 0);
+      console.log('Event counts per member:', eventCounts);
       this.chartDataMembers = [{
-        data: count
+        data: eventCounts
       }];
     });
     
